@@ -678,7 +678,7 @@ exec(open(SP+"content2.py").read())
 
 # HOME (built after all profiles so it can feature the newest ones)
 import html as _h, datetime
-LATEST_ISSUE=("A roaster fired with wood","https://wicked-good-coffee.beehiiv.com/p/a-roaster-fired-with-wood")
+LATEST_ISSUE=("A roaster where no two shops match","https://wicked-good-coffee.beehiiv.com/p/a-roaster-where-no-two-shops-match")
 METHODS=[("Pour-over","pour-over","2½ to 3½ min"),("French press","french-press","4 min steep"),("AeroPress","aeropress","About 2 min"),("Moka pot","moka-pot","About 5 min"),("Siphon","siphon","About 2½ min"),("Espresso","espresso-basics","25 to 30 sec"),("Drip machine","drip-coffee-maker","4 to 8 min"),("Cold brew","cold-brew","12 to 24 hours"),("Percolator","percolator","4 to 8 min")]
 TIPS=[
  ("Pour-over","pour-over","Start with 20 g (0.7 oz) of coffee and 320 g (about 11 fl oz) of water, ground medium-fine, with water at 195 to 205°F."),
@@ -692,7 +692,7 @@ TIPS=[
  ("Percolator","percolator","Use about 10 g (0.35 oz) of coarse coffee per 240 g (8 fl oz) of water, and turn the heat to low once it starts perking."),
  ("Grind size","grind-size","If a cup tastes sour or thin, grind finer. If it tastes bitter or harsh, grind coarser. Change one thing at a time."),
 ]
-FEATURED="subculture-jupiter"
+FEATURED=None
 def build_home():
     rows={}
     for sl,m,t,b in EXTRA_R+EXTRA_S:

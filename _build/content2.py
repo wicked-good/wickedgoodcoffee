@@ -1188,3 +1188,39 @@ SJ = """
 SJ+=_note("This profile is based on Glenn's visit to Subculture Coffee at Harbourside Place on November 17, 2026. Menu items, equipment and the silent-auction event are from photos taken on the same visit. Address and hours are as posted on the shop's listing at Harbourside Place. See also the Subculture roaster profile and the Delray shop profile, both linked above.",[("Subculture at Harbourside Place","https://harboursideplace.com/subculture-coffee/"),("Subculture Coffee","https://www.subculturecoffee.com/")])
 place("coffee-shops","subculture-jupiter","Subculture Coffee at Harbourside Place in Jupiter, Florida","The Jupiter location of Subculture Coffee Roasters sits in the Harbourside Place development and roasts on site. A visit, the room, the roaster, and where to start.","A Subculture Coffee shop in Jupiter, Florida, with hand-drawn murals, egg chairs, and a magenta drum roaster on the floor.",SJ,"Coffee shop, Jupiter, Florida, November 2026","shops")
 EXTRA_S.append(("subculture-jupiter","Jupiter, Florida","Subculture Coffee at Harbourside","A Subculture shop at Harbourside Place in Jupiter, with a magenta drum roaster on the floor."))
+
+BC = """
+    <p>Barrington Coffee Roasting Company has roasted coffee in the Berkshires since 1993. Today its roastery sits on Quarry Hill Road in Lee, Massachusetts, in a building the company designed itself, and it roasts each day's coffee only after the orders come in.</p>
+
+    <div class="recipe">
+      <h2>The short version</h2>
+      <dl>
+        <dt>Roastery</dt><dd>165 Quarry Hill Road, Lee, MA 01238, about 1.5 miles off the Mass Pike, per its roastery page. Phone 413-243-3008.</dd>
+        <dt>Hours</dt><dd>Its contact page says the roastery is open to the public Monday through Friday, 9am to 4pm. That is as posted on the page in our copy dated November 26, 2026. Call before you drive.</dd>
+        <dt>Founded</dt><dd>1993, by Gregg Charbonneau and Barth Anderson, per the company</dd>
+        <dt>Cafe</dt><dd>None confirmed at the roastery. See "The place" below.</dd>
+      </dl>
+    </div>
+
+    <h2>The place</h2>
+    <p>This section is researched, not remembered. Glenn has not been here, so there is no first-hand description of the room, the smell, or where to sit. What the published sources do say is below, and what they leave out is marked unconfirmed.</p>
+    <p><strong>The building.</strong> Per the company's roastery page, it designed the facility itself in 2005. Berkshire Living (June 2006) described a 5,250 square foot custom building in Lee that the company had moved into the previous December. Before that, per the same article, it roasted from a small space behind an ice cream shop in Great Barrington. Charbonneau led the construction project, per the article.</p>
+    <p><strong>Visiting.</strong> Per the company, three roasters of different sizes run there, and visitors can watch production through windows at reception and are offered a cup of the latest coffee on the house. Whether there are seats, a counter, or a retail shelf is unconfirmed.</p>
+    <p><strong>The surroundings.</strong> The company places the roastery in the Berkshires, about 1.5 miles off Mass Pike exit 10. Beyond that, the sources do not describe the setting. The 2006 article does mention that the Manhattan coffee bar Joe was opened by a talent agent whose sister, an aspiring opera singer, had spent a summer at Tanglewood and pointed him to Barrington. It is a small sign of how far the company's name traveled from the hills of western Massachusetts.</p>
+    <p><strong>How locals use it.</strong> Unconfirmed. The sources describe a wholesale and mail-order business with a training center, not a neighborhood cafe.</p>
+
+    <h2>How they work</h2>
+    <p>Per the company and WGBH (Danielle DeSiato, April 2018), it roasts to order, and only the amount needed to fill that day's orders. The company says it buys directly from family farms, collaborative projects, and cooperatives, with some relationships going back to the early 1990s, and that its coffees regularly score 90 points or higher with professional quality analysts. Those are the company's own claims. It links to its Coffee Review listings, which we did not independently tally.</p>
+
+    <h2>The people</h2>
+    <p>Per its history page, Charbonneau and Anderson met in college. Berkshire Living adds that they met at Simon's Rock in 1984. Anderson, trained in environmental studies, handles green coffee buying. Charbonneau, an art major who worked in art restoration, handles the books. Per the company, the two still unload green coffee, cup, and roast, while a team now runs daily operations. A chapter on the company appears in Rebecca Gray's 2019 book American Artisanal, per the company.</p>
+
+    <h2>Classes</h2>
+    <p>The Berkshire Training Center, inside the roastery, teaches professional partners cupping, farm-to-cup, and barista classes, per the company. Its public Friday cupping class, where you roast a batch and take home a bag, is listed as postponed with no restart date, so ask before planning around it.</p>
+
+    <h2>Where to start</h2>
+    <p>The company's history page names Barrington Gold Espresso Blend. Check its shop for what is current.</p>
+"""
+BC+=_note("This profile is researched from published sources, not from a visit. Hours and offerings change, so check before you go. WGBH listed two Boston cafes in 2018; the company's current contact page lists only the roastery, so those are not claimed here.",[("Barrington Coffee","https://barringtoncoffee.com"),("its roastery page","https://barringtoncoffee.com/locations/roastery/"),("its history page","https://barringtoncoffee.com/who-we-are/our-history/"),("its contact page","https://barringtoncoffee.com/contact/"),("Berkshire Living, June 2006","https://barringtoncoffee.com/wp-content/uploads/2010/01/dream_beans_article.pdf"),("WGBH","https://www.wgbh.org/dining-out/2018/04/19/massachusetts-coffee-roasters")])
+place("roasters","barrington-coffee","Barrington Coffee Roasting Company in Lee, Massachusetts","Barrington Coffee has roasted in the Berkshires since 1993 and now works from a roastery in Lee, Massachusetts. The building, the people, and what is confirmed.","A Berkshires roaster in Lee, Massachusetts, that roasts to order in a building it designed itself.",BC,"Roaster profile, Massachusetts, December 2026","roasters")
+EXTRA_R.append(("barrington-coffee","Lee, Massachusetts","Barrington Coffee Roasting Company","A Berkshires roaster since 1993 that roasts to order in a building it designed itself."))
