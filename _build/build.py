@@ -17,6 +17,7 @@ HERO_ALT={
  "subculture-delray":"The Subculture Coffee shop in Delray Beach, a low building painted in bold geometric shapes, with palm trees out front and 302 above the door.",
  "subculture-jupiter":"The Harbourside Place directory sign in Jupiter, Florida, listing Subculture Coffee Roasters alongside Tommy Bahama, The Jupiter Grill and Sand by Lola Dre, with palm trees in the background.",
  "slave-to-the-grind":"The green awning of Slave to the Grind in Bronxville, with gold old-English lettering, and people at small sidewalk tables under autumn trees.",
+ "barrington-coffee":"Main Street in Lee, Massachusetts, with red-brick storefronts and a white-columned building under a gray sky.",
  "greisers":"The hand-painted Coffee & Market sign at Greiser's in Easton, Connecticut, above a storefront with marble cafe tables and a vintage red gas pump.",
  "french-press":"A chrome-collared Bodum Original french press on a marble counter, grounds steeping inside the glass.",
  "moka-pot":"A stainless steel Bialetti moka pot sitting on a glass-top electric stove.",
@@ -696,6 +697,10 @@ TIPS=[
  ("Grind size","grind-size","If a cup tastes sour or thin, grind finer. If it tastes bitter or harsh, grind coarser. Change one thing at a time."),
 ]
 FEATURED=None
+# Credits for openly licensed photos that appear on the home page (slug -> HTML).
+PHOTO_CREDITS={
+ "barrington-coffee":'Main Street, Lee, Massachusetts (September 22, 2012): photo by <a href="https://commons.wikimedia.org/wiki/File:Main_Street,_Lee_MA.jpg">John Phelan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons. Resized.',
+}
 def build_home():
     rows={}
     for sl,m,t,b in EXTRA_R+EXTRA_S:
@@ -721,6 +726,9 @@ def build_home():
         if it["img"]:
             return f'<img class="{cls}" src="{it["img"]}" alt="{_h.escape(HERO_ALT.get(it["slug"],it["name"]+", storefront"))}" loading="lazy">'
         return f'<div class="{cls} plainthumb" aria-hidden="true"><span>{_h.escape(it["town"].split(",")[0] or it["name"])}</span></div>'
+    shown=[feat["slug"]]+[it["slug"] for it in others]
+    credits=[PHOTO_CREDITS[sl] for sl in shown if sl in PHOTO_CREDITS and any(it["slug"]==sl and it["img"] for it in [feat]+others)]
+    credit_html=('\n      <p class="note">Photo credits: '+" ".join(credits)+'</p>') if credits else ""
     wk=datetime.date.today().isocalendar()[1]
     tn,tg,tt=TIPS[wk%len(TIPS)]
     cards="".join(f'''
@@ -760,7 +768,7 @@ def build_home():
         </div>
       </a>
       <div class="tiles">{cards}{tipcard}
-      </div>
+      </div>{credit_html}
     </div>
   </section>
 
